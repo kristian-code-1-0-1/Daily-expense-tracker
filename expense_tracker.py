@@ -21,12 +21,12 @@ def save_expenses(expenses):
 
 
 def main():
-    print("Welcome to te Daily Expense Tracker!")
-    print("\\Menu:")
+    print("Welcome to the Daily Expense Tracker!")
+    print("\nMenu:")
     print("1. Add a new expense")
     print("2. View all expenses")
     print("3. Calculate total and average expense")
-    print("4. Clear al expenses")
+    print("4. Clear all expenses")
     print("5. Exit")
 
 
@@ -49,7 +49,7 @@ def main():
                     continue
                 gastos_totales.append(gasto)
                 save_expenses(gastos_totales)
-                print("Expense added sucessfully!")
+                print("Expense added successfully!")
             except ValueError:
                 print("Invalid amount. Please enter a valid number.")
     
