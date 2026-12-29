@@ -35,7 +35,7 @@ def main():
 
     while True:
         try:
-            pedido = int(input("\\nEnter your choice (1-5): "))
+            pedido = int(input("\nEnter your choice (1-5): "))
         except ValueError:
             print("Invalid input. Please enter a number between 1 and 5.")
             continue
@@ -58,7 +58,7 @@ def main():
             if len(gastos_totales) == 0:
                 print("No expenses recorded yet.")
             else:
-                print("your expenses:")
+                print("Your expenses:")
                 for i in range(len(gastos_totales)):
                     print(f"{i + 1}. {gastos_totales[i]:.2f}")
     
