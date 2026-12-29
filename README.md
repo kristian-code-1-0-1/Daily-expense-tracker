@@ -1,5 +1,7 @@
 # Daily Expense Tracker (Python)
 
+## About
+
 Aplicación de consola desarrollada en Python para registrar, listar, promediar y gestionar gastos diarios con almacenamiento persistente en archivo de texto ('expenses.txt').
 
 ## Caracteristicas
