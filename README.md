@@ -13,6 +13,6 @@ Aplicación de consola desarrollada en Python para registrar, listar, promediar 
 ## Certificación
 Este proyecto usa los fundamentos aprendidos en el curso **Python Fundamentals**
 - **Certificado oficial:** [Ver certificado de Kristian Peñaranda](https://coddy.tech/certifications/es/fY7Fox-python-ZP9neU)
-- **ID de credencial:** 'fY7Tox-python-ZP9neU'
+- **ID de credencial:** 'fY7Fox-python-ZP9neU'
 - **Fecha de emisión:** 28 de diciembre de 2026
 <img width="1111" height="780" alt="image" src="https://github.com/user-attachments/assets/08098ebc-470a-4ff6-850e-7d2a2941f6fa" />
